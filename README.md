@@ -4,8 +4,10 @@
 
 ## 快速开始
 
+需要 Python ≥3.11（本项目使用本机 uv 提供的 Python 3.12.14）。
+
 ```powershell
-python -m venv .venv
+& "C:\Users\26960\AppData\Roaming\uv\python\cpython-3.12.14-windows-x86_64-none\python.exe" -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 Copy-Item .env.example .env   # 填入 DEEPSEEK_API_KEY / DEEPSEEK_MODEL
