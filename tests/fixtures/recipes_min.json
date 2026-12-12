@@ -1,0 +1,33 @@
+[
+  {
+    "id": "tomato-egg",
+    "name": "西红柿炒鸡蛋",
+    "category": "vegetable_dish",
+    "ingredients": [
+      {"name": "西红柿", "amount": "2 个"},
+      {"name": "鸡蛋", "amount": "3 个"}
+    ],
+    "steps": ["打蛋", "翻炒"],
+    "servings": 2,
+    "servings_estimated": true,
+    "minutes": 15,
+    "difficulty": "简单",
+    "tips": [],
+    "source_path": "dishes/vegetable_dish/西红柿炒鸡蛋.md"
+  },
+  {
+    "id": "cabbage",
+    "name": "手撕包菜",
+    "category": "vegetable_dish",
+    "ingredients": [
+      {"name": "包菜", "amount": "半棵"}
+    ],
+    "steps": ["手撕", "翻炒"],
+    "servings": 2,
+    "servings_estimated": true,
+    "minutes": null,
+    "difficulty": null,
+    "tips": [],
+    "source_path": "dishes/vegetable_dish/手撕包菜.md"
+  }
+]
