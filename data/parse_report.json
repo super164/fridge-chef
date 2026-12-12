@@ -1,0 +1,13 @@
+{
+  "total": 375,
+  "parsed": 374,
+  "failed": 0,
+  "skipped": 1,
+  "failures": [],
+  "skips": [
+    {
+      "path": "dishes/template/示例菜/示例菜.md",
+      "reason": "template"
+    }
+  ]
+}
