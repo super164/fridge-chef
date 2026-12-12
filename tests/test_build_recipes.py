@@ -150,3 +150,28 @@ def test_build_all_skips_template_and_readme(tmp_path: Path):
 
     saved_report = json.loads(report_path.read_text(encoding="utf-8"))
     assert saved_report["parsed"] == 1
+
+
+def test_parse_recipe_supports_dash_and_plus_bullets(tmp_path: Path):
+    sample = """# 测试菜的做法
+
+## 必备原料和工具
+
+- 西红柿
++ 鸡蛋
+
+## 计算
+
+- 西红柿 = 1 个
++ 鸡蛋 = 2 个
+
+## 操作
+
+- 切
++ 炒
+"""
+    md = write_sample(tmp_path, "test/测试菜.md", sample)
+    recipe = parse_recipe(md, tmp_path)
+
+    assert [item["name"] for item in recipe["ingredients"]] == ["西红柿", "鸡蛋"]
+    assert recipe["steps"] == ["切", "炒"]
