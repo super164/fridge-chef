@@ -13,4 +13,4 @@ def test_run_repl_prints_and_exits_on_exit_command():
     outputs = []
     inputs = iter(["第一句", "exit"])
     run_repl(lambda q: f"reply:{q}", input_fn=lambda _: next(inputs), output_fn=outputs.append)
-    assert outputs == ["reply:第一句"]
+    assert outputs == ["AI>reply:第一句"]
