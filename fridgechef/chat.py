@@ -1,7 +1,11 @@
 import argparse
 from dotenv import load_dotenv
+
+from fridgechef.agent import build_agent,agent_responder
 from fridgechef.config import load_config
+from fridgechef.memory import open_checkpointer, thread_config
 from fridgechef.prompts import build_chain
+from langchain_core.messages import AIMessageChunk
 
 from fridgechef.llm import make_model
 
@@ -18,10 +22,10 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
 #         return response.content
 #     return respond
 
-def chat_responder(chain):
-    def responder(question:str)->str:
-        return chain.invoke({"question":question})
-    return responder
+# def chat_responder(chain):
+#     def responder(question:str)->str:
+#         return chain.invoke({"question":question})
+#     return responder
 
 def run_once(responder,question:str)->str:
     return responder(question)
@@ -38,21 +42,40 @@ def run_repl(responder,input_fn=input,output_fn=print)->None:
 
 def main(argv:list[str]|None=None)-> int:
     load_dotenv()
-    config = load_config()
     args= parse_args(argv)
-    model = make_model(config)
-    chat=build_chain(model)
-    responder = chat_responder(chat)
-    if args.once is not None:
-        if args.stream:
-            for chunk in chat.stream({"question": args.once}):
-                print(chunk, end="", flush=True)
-            print()
+    config = load_config()
+    with open_checkpointer(config.db_path) as saver:
+        agent=build_agent(config,tools=[],checkpointer=saver)
+        responder=agent_responder(agent,args.thread)
+        if args.once is not None:
+            if args.stream:
+                for chunk,_ in agent.stream(
+                    {"messages":[{"role":"user","content":args.once}]},
+                    config= thread_config(args.thread),
+                    stream_mode="messages",
+                ):
+                    if isinstance(chunk,AIMessageChunk) and chunk.content:
+                        print(chunk.content,end="",flush=True)
+                print()
+            else:
+                print(run_once(responder,args.once))
         else:
-            print(run_once(responder, args.once))
-    else:
-        run_repl(responder)
+            run_repl(responder)
     return 0
+
+    # model = make_model(config)
+    # chat=build_chain(model)
+    # responder = chat_responder(chat)
+    # if args.once is not None:
+    #     if args.stream:
+    #         for chunk in chat.stream({"question": args.once}):
+    #             print(chunk, end="", flush=True)
+    #         print()
+    #     else:
+    #         print(run_once(responder, args.once))
+    # else:
+    #     run_repl(responder)
+    # return 0
 
 if __name__=="__main__":
     raise SystemExit(main())
