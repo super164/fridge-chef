@@ -384,11 +384,6 @@
         "name": "花生油",
         "amount": "",
         "optional": false
-      },
-      {
-        "name": "密封袋",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -467,16 +462,6 @@
       },
       {
         "name": "糖",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "厨房秤",
-        "amount": "",
-        "optional": true
-      },
-      {
-        "name": "大不锈钢碗",
         "amount": "",
         "optional": false
       }
@@ -964,21 +949,6 @@
         "name": "香菜一颗",
         "amount": "",
         "optional": false
-      },
-      {
-        "name": "盆（两个）",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "菜刀一个",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "笊篱一个、锅铲一个",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -1093,11 +1063,6 @@
     "name": "红烧鱼头",
     "category": "aquatic",
     "ingredients": [
-      {
-        "name": "注：如果有可能，尽量另准备一把菜刀，超市或市场上均有廉价且刀片更厚的菜刀，刀片厚度在 5-7mm 为最佳。",
-        "amount": "",
-        "optional": false
-      },
       {
         "name": "大葱、姜、大蒜、香菜、美人椒",
         "amount": "",
@@ -1507,43 +1472,8 @@
         "optional": false
       },
       {
-        "name": "蒸笼（含蒸锅）",
-        "amount": "",
-        "optional": false
-      },
-      {
         "name": "清水",
         "amount": "5L",
-        "optional": false
-      },
-      {
-        "name": "铁锅",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "塑料盘或塑料盆（腌鱼用）",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "一次性手套",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "蒸鱼盘子（能平放下一条鱼即可）",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "削皮刀",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "防烫盘夹（或者防烫手套）",
-        "amount": "",
         "optional": false
       }
     ],
@@ -1688,16 +1618,6 @@
       },
       {
         "name": "柠檬",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "平底煎锅",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "厨房用夹",
         "amount": "",
         "optional": false
       }
@@ -2330,11 +2250,6 @@
         "name": "果酱",
         "amount": "",
         "optional": false
-      },
-      {
-        "name": "面包机",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -2372,16 +2287,6 @@
       },
       {
         "name": "油",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "分可控火候微波炉或不可控火候微波炉（定义和分辨方式请见附加内容）",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "筷子或牙签",
         "amount": "",
         "optional": false
       }
@@ -2422,21 +2327,6 @@
     "ingredients": [
       {
         "name": "新鲜鸡蛋（推荐 AA 级）",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "100°C 沸水锅（直径≥ 15cm）",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "30°C 温水锅（直径≥ 15cm）",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "定时器",
         "amount": "",
         "optional": false
       }
@@ -2534,16 +2424,6 @@
         "name": "香油",
         "amount": "",
         "optional": false
-      },
-      {
-        "name": "耐热碗",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "保鲜膜或微波炉专用盖",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -2577,11 +2457,6 @@
     "name": "微波炉蛋糕",
     "category": "breakfast",
     "ingredients": [
-      {
-        "name": "能放进微波炉的容器",
-        "amount": "",
-        "optional": false
-      },
       {
         "name": "黄油",
         "amount": "",
@@ -2684,11 +2559,6 @@
       },
       {
         "name": "面包（推荐酸面团面包 Sourdough、恰巴塔 Ciabatta 或厚切吐司）",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "宽口平底锅（带锅盖）",
         "amount": "",
         "optional": false
       }
@@ -2839,11 +2709,6 @@
         "optional": false
       },
       {
-        "name": "放得下玉米的锅",
-        "amount": "",
-        "optional": false
-      },
-      {
         "name": "水",
         "amount": "",
         "optional": false
@@ -2881,16 +2746,6 @@
     "ingredients": [
       {
         "name": "鸡蛋",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "厨房用温度计（尽量选用带有夹子的温度计）",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "杯子（无特定要求，只要是杯子就行）",
         "amount": "",
         "optional": false
       },
@@ -2945,11 +2800,6 @@
     "ingredients": [
       {
         "name": "鸡蛋",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "电锅",
         "amount": "",
         "optional": false
       },
@@ -3226,11 +3076,6 @@
         "name": "培根",
         "amount": "",
         "optional": false
-      },
-      {
-        "name": "空气炸锅或者油锅",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -3347,11 +3192,6 @@
         "name": "热水",
         "amount": "",
         "optional": false
-      },
-      {
-        "name": "锡纸或保鲜膜",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -3384,11 +3224,6 @@
       },
       {
         "name": "圆碟子",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "蒸架",
         "amount": "",
         "optional": false
       },
@@ -3493,11 +3328,6 @@
         "name": "火腿片",
         "amount": "",
         "optional": true
-      },
-      {
-        "name": "轻食机",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -3673,16 +3503,6 @@
         "name": "鸡精",
         "amount": "",
         "optional": false
-      },
-      {
-        "name": "耐热容器，用于开水去皮",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "硬质炒勺，用于翻炒和按压西红柿",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -3755,16 +3575,6 @@
       },
       {
         "name": "花生油（可用菜籽油替换）",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "家庭小陶瓷碗",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "家庭铁勺子",
         "amount": "",
         "optional": false
       },
@@ -3963,11 +3773,6 @@
       },
       {
         "name": "绵白糖：可以不加水",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "炒糖色过程火不要太大！！！电磁炉温度不够，火候过了发苦，不够发甜",
         "amount": "",
         "optional": false
       }
@@ -4200,11 +4005,6 @@
         "name": "水",
         "amount": "",
         "optional": false
-      },
-      {
-        "name": "可密封容器（建议使用高硼硅试剂瓶，便宜）",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -4299,11 +4099,6 @@
         "optional": false
       },
       {
-        "name": "过滤网",
-        "amount": "",
-        "optional": true
-      },
-      {
         "name": "（那个...有摆盘需求的话，可以来点蓝莓 and/or 咖啡粉）",
         "amount": "",
         "optional": false
@@ -4344,26 +4139,6 @@
         "name": "原味奥利奥",
         "amount": "",
         "optional": false
-      },
-      {
-        "name": "电动打蛋器",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "一个容量在 600 毫升以上且直径小（PS: 需要注意能放得下电动打蛋仪）深度深的容器（如准备了冰淇淋模具 容器需要有尖嘴方便转移）",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "小刀（或者可以去除夹心的工具）",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "冰淇淋模具",
-        "amount": "",
-        "optional": true
       }
     ],
     "steps": [
@@ -4392,26 +4167,6 @@
     "name": "戚风蛋糕",
     "category": "dessert",
     "ingredients": [
-      {
-        "name": "烤箱（电饭锅可替代，但大多情况下由于锅胆材质问题易失败）",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "打蛋器（电动最好，手动费力且有一定失败概率）或筷子（非常不推荐）",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "铝合金阳极模具（千万不能选不沾模具，常用尺寸为 6 寸或 8 寸）",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "刮刀（用于翻拌蛋糕糊）",
-        "amount": "",
-        "optional": false
-      },
       {
         "name": "鸡蛋",
         "amount": "",
@@ -4573,16 +4328,6 @@
         "name": "朗姆酒（不喜欢酒的朋友可省略，可按照自己口味调节）",
         "amount": "",
         "optional": false
-      },
-      {
-        "name": "一个装成品的容器（这里用的是玻璃乐扣）",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "打蛋器（手劲儿大的朋友也可以锻炼臂力）",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -4726,11 +4471,6 @@
         "name": "白糖",
         "amount": "",
         "optional": false
-      },
-      {
-        "name": "大约 20cm × 15cm 的耐热方形容器",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -4852,22 +4592,7 @@
         "optional": false
       },
       {
-        "name": "烤箱 大小不限",
-        "amount": "",
-        "optional": false
-      },
-      {
         "name": "克数称",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "搅拌器 包含且不限于筷子 打蛋器等工具",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "筛网 网孔约为 1 毫米",
         "amount": "",
         "optional": false
       }
@@ -4976,11 +4701,6 @@
         "optional": false
       },
       {
-        "name": "锡纸盘",
-        "amount": "",
-        "optional": false
-      },
-      {
         "name": "油",
         "amount": "",
         "optional": false
@@ -5065,16 +4785,6 @@
         "name": "葡萄干",
         "amount": "",
         "optional": false
-      },
-      {
-        "name": "刨丝器",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "厚底锅",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -5147,16 +4857,6 @@
       },
       {
         "name": "白砂糖",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "料理搅拌机（电动打蛋器也可以）",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "筛网",
         "amount": "",
         "optional": false
       }
@@ -5273,11 +4973,6 @@
         "name": "香草精",
         "amount": "",
         "optional": false
-      },
-      {
-        "name": "冰淇淋模具",
-        "amount": "",
-        "optional": true
       }
     ],
     "steps": [
@@ -5323,11 +5018,6 @@
         "name": "吉利丁片",
         "amount": "",
         "optional": false
-      },
-      {
-        "name": "筛网",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -5353,26 +5043,6 @@
     "name": "雪花酥",
     "category": "dessert",
     "ingredients": [
-      {
-        "name": "不粘平底锅",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "烘焙刮刀（可用锅铲代替，小心使用破坏不粘锅涂层）",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "一次性塑料手套",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "雪花酥/牛轧糖模具",
-        "amount": "",
-        "optional": false
-      },
       {
         "name": "无盐黄油",
         "amount": "",
@@ -5425,36 +5095,6 @@
     "name": "魔芋蛋糕",
     "category": "dessert",
     "ingredients": [
-      {
-        "name": "电动打蛋器",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "金属蛋糕模具（形状任意）",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "烘焙纸",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "餐刀（用于翻拌和抹平蛋糕糊）",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "隔热手套",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "[可选] 分蛋器",
-        "amount": "",
-        "optional": false
-      },
       {
         "name": "鸡蛋",
         "amount": "",
@@ -5554,21 +5194,6 @@
         "name": "白砂糖 100 克",
         "amount": "",
         "optional": false
-      },
-      {
-        "name": "小锅",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "搅拌工具",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "模具或碗",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -5611,21 +5236,6 @@
         "name": "蓝天原味伏特加",
         "amount": "",
         "optional": false
-      },
-      {
-        "name": "吧勺",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "利口酒杯",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "打火机",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -5658,16 +5268,6 @@
       },
       {
         "name": "冰镇苏打水",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "压汁器",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "海波杯",
         "amount": "",
         "optional": false
       },
@@ -5712,16 +5312,6 @@
       },
       {
         "name": "冰糖",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "过滤网",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "大锅",
         "amount": "",
         "optional": false
       }
@@ -5769,11 +5359,6 @@
         "name": "薄荷汁 10ml / 薄荷粉 10g",
         "amount": "",
         "optional": false
-      },
-      {
-        "name": "一次性透明塑料杯",
-        "amount": "",
-        "optional": true
       },
       {
         "name": "遇水发光冰块",
@@ -5842,11 +5427,6 @@
         "name": "糖",
         "amount": "",
         "optional": false
-      },
-      {
-        "name": "小奶锅",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -5904,11 +5484,6 @@
         "name": "柠檬",
         "amount": "",
         "optional": true
-      },
-      {
-        "name": "手动压汁器",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -5967,16 +5542,6 @@
         "name": "白砂糖",
         "amount": "",
         "optional": false
-      },
-      {
-        "name": "工具",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "榨汁机",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -6017,11 +5582,6 @@
         "name": "全脂奶粉或淡奶",
         "amount": "",
         "optional": false
-      },
-      {
-        "name": "杯子，例如带刻度的杯子，陶瓷杯或保温杯",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -6047,27 +5607,12 @@
     "category": "drink",
     "ingredients": [
       {
-        "name": "杯子",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "水果刀",
-        "amount": "",
-        "optional": false
-      },
-      {
         "name": "牛奶",
         "amount": "",
         "optional": false
       },
       {
         "name": "冰块",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "调理机/果汁机",
         "amount": "",
         "optional": false
       }
@@ -6112,16 +5657,6 @@
         "name": "冰",
         "amount": "",
         "optional": true
-      },
-      {
-        "name": "工具",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "雪克杯",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -6174,11 +5709,6 @@
       },
       {
         "name": "克称",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "带刻度容器",
         "amount": "",
         "optional": false
       },
@@ -6251,32 +5781,12 @@
         "optional": false
       },
       {
-        "name": "大号的玻璃杯",
-        "amount": "",
-        "optional": false
-      },
-      {
         "name": "搅拌棒",
         "amount": "",
         "optional": false
       },
       {
-        "name": "量酒器",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "调酒杯",
-        "amount": "",
-        "optional": false
-      },
-      {
         "name": "吸管",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "水果刀",
         "amount": "",
         "optional": false
       }
@@ -6340,11 +5850,6 @@
         "name": "薄荷叶或坚果碎",
         "amount": "",
         "optional": true
-      },
-      {
-        "name": "搅拌机（破壁机/榨汁机）",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -6410,16 +5915,6 @@
         "name": "薄荷叶或其他绿叶",
         "amount": "",
         "optional": true
-      },
-      {
-        "name": "工具",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "手动压汁器",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -6518,11 +6013,6 @@
         "name": "[蔗糖糖浆](../../condiment/蔗糖糖浆/蔗糖糖浆.md)",
         "amount": "",
         "optional": true
-      },
-      {
-        "name": "工具",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -6636,16 +6126,6 @@
       },
       {
         "name": "清水 720g + 600g（720 克用于蒸饭，后 500g 用于发酵）",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "蒸锅（电饭煲即可）",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "干净密封玻璃或陶瓷容器 1 个",
         "amount": "",
         "optional": false
       }
@@ -6766,11 +6246,6 @@
         "name": "方糖",
         "amount": "",
         "optional": true
-      },
-      {
-        "name": "北京二锅头酒",
-        "amount": "",
-        "optional": true
       }
     ],
     "steps": [
@@ -6821,11 +6296,6 @@
         "name": "新鲜绿叶",
         "amount": "",
         "optional": true
-      },
-      {
-        "name": "手动压汁器",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -6886,16 +6356,6 @@
       },
       {
         "name": "新鲜绿叶",
-        "amount": "",
-        "optional": true
-      },
-      {
-        "name": "手动压汁器",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "雪克瓶",
         "amount": "",
         "optional": true
       }
@@ -6979,11 +6439,6 @@
         "name": "冰块",
         "amount": "",
         "optional": false
-      },
-      {
-        "name": "高球杯（容量 300ml）",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -7023,11 +6478,6 @@
       },
       {
         "name": "啤酒",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "32 厘米以上的炒锅一个(锅太小难炒",
         "amount": "",
         "optional": false
       },
@@ -7603,11 +7053,6 @@
       },
       {
         "name": "牛腱子（或其他肉类）",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "滤网",
         "amount": "",
         "optional": false
       }
@@ -8463,11 +7908,6 @@
     "category": "meat_dish",
     "ingredients": [
       {
-        "name": "铝箔纸",
-        "amount": "",
-        "optional": false
-      },
-      {
         "name": "手枪腿鸡腿",
         "amount": "",
         "optional": false
@@ -8760,11 +8200,6 @@
         "name": "葱",
         "amount": "",
         "optional": false
-      },
-      {
-        "name": "捣药罐",
-        "amount": "",
-        "optional": true
       }
     ],
     "steps": [
@@ -9588,16 +9023,6 @@
     "name": "巴基斯坦牛肉咖喱",
     "category": "meat_dish",
     "ingredients": [
-      {
-        "name": "普通的炒锅",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "电饭煲/电炖锅",
-        "amount": "",
-        "optional": false
-      },
       {
         "name": "Masala 粉（品牌可选 Shan）",
         "amount": "",
@@ -10499,11 +9924,6 @@
     "category": "meat_dish",
     "ingredients": [
       {
-        "name": "炖煮锅，高压锅",
-        "amount": "",
-        "optional": true
-      },
-      {
         "name": "牛腩（首选坑腩，带筋的部位）",
         "amount": "",
         "optional": false
@@ -11174,16 +10594,6 @@
         "optional": false
       },
       {
-        "name": "烧烤炉",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "烤网",
-        "amount": "",
-        "optional": false
-      },
-      {
         "name": "炭火或燃气",
         "amount": "",
         "optional": false
@@ -11678,11 +11088,6 @@
         "name": "糖",
         "amount": "",
         "optional": false
-      },
-      {
-        "name": "炒锅 / 煎锅",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -11714,16 +11119,6 @@
     "name": "牛排",
     "category": "meat_dish",
     "ingredients": [
-      {
-        "name": "平底锅（有条件的推荐铸铁平底锅）",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "锡箔纸",
-        "amount": "",
-        "optional": true
-      },
       {
         "name": "汤匙",
         "amount": "",
@@ -12002,11 +11397,6 @@
       },
       {
         "name": "油",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "锡纸盘",
         "amount": "",
         "optional": false
       }
@@ -12842,16 +12232,6 @@
     "category": "meat_dish",
     "ingredients": [
       {
-        "name": "注：如果有可能，请尽量把刀磨的锋利一些。",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "工具：`锅`（砂锅为宜，铝锅其次，高压锅也可以，最好不要铁锅、铜锅）",
-        "amount": "",
-        "optional": false
-      },
-      {
         "name": "主料：`五花肉`",
         "amount": "",
         "optional": false
@@ -12896,11 +12276,6 @@
     "name": "简易红烧肉",
     "category": "meat_dish",
     "ingredients": [
-      {
-        "name": "注：如果有可能，请尽量把刀磨的锋利一些。",
-        "amount": "",
-        "optional": false
-      },
       {
         "name": "主料：`大肉`、`鸡蛋`、`豆皮`",
         "amount": "",
@@ -14508,16 +13883,6 @@
         "optional": false
       },
       {
-        "name": "燃气灶（西红柿去皮用）",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "高压锅/砂锅/普通铝锅（铁锅）",
-        "amount": "",
-        "optional": false
-      },
-      {
         "name": "2cm 两段葱段、两片姜片，葱花、姜各 10g",
         "amount": "",
         "optional": false
@@ -14767,26 +14132,6 @@
         "name": "红椒",
         "amount": "",
         "optional": true
-      },
-      {
-        "name": "蒸锅或电蒸炉",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "耐热盘（适合蒸的盘子）",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "刀和砧板",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "小碗（调酱汁用）",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -16015,11 +15360,6 @@
         "optional": false
       },
       {
-        "name": "水果刀",
-        "amount": "",
-        "optional": false
-      },
-      {
         "name": "咸鸭蛋（推荐留夫鸭的，这个是灵魂）",
         "amount": "",
         "optional": false
@@ -16243,11 +15583,6 @@
       },
       {
         "name": "食用油",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "搅拌机/料理机",
         "amount": "",
         "optional": false
       }
@@ -16568,11 +15903,6 @@
         "name": "黄瓜、大蒜、绿豆芽",
         "amount": "",
         "optional": false
-      },
-      {
-        "name": "盆、碗、盘子、蒜臼",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -16626,11 +15956,6 @@
         "name": "50 ml 清水",
         "amount": "",
         "optional": false
-      },
-      {
-        "name": "平底锅 或 微波炉",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -16664,16 +15989,6 @@
     "category": "semi-finished",
     "ingredients": [
       {
-        "name": "需要烤箱 1 个（有上下火功能的最佳，也可以没有）",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "隔热手套 1 双",
-        "amount": "",
-        "optional": false
-      },
-      {
         "name": "网购蛋挞液 1 盒，蛋挞皮 1 盒（附近的大超市也可以，比如家乐福、沃尔玛等等）",
         "amount": "",
         "optional": false
@@ -16703,11 +16018,6 @@
     "ingredients": [
       {
         "name": "1 袋半成品薯条（推荐品牌麦肯）",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "1 个空气炸锅（喜欢脆的切忌小牌子）",
         "amount": "",
         "optional": false
       }
@@ -16902,11 +16212,6 @@
         "name": "香叶 10 g",
         "amount": "",
         "optional": false
-      },
-      {
-        "name": "粉碎机",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -16958,11 +16263,6 @@
         "optional": false
       },
       {
-        "name": "必备：厨房纸",
-        "amount": "",
-        "optional": false
-      },
-      {
         "name": "可选：黄油（JD 买小盒装的，一片一小盒）",
         "amount": "",
         "optional": false
@@ -16974,11 +16274,6 @@
       },
       {
         "name": "可选：罗勒碎",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "可选：空气炸锅烤架（用烤架油比较少，底下更容易熟，洗起来麻烦。不用的话比较入味。看个人选择啦）",
         "amount": "",
         "optional": false
       }
@@ -17111,11 +16406,6 @@
     "ingredients": [
       {
         "name": "未过期的一袋速冻馄饨（自带调味料包更佳）",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "电饭煲（推荐品牌小米智能电饭煲）",
         "amount": "",
         "optional": false
       },
@@ -17443,11 +16733,6 @@
         "name": "食盐",
         "amount": "",
         "optional": false
-      },
-      {
-        "name": "砂锅或深汤锅",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -17490,16 +16775,6 @@
     "name": "排骨苦瓜汤",
     "category": "soup",
     "ingredients": [
-      {
-        "name": "电压力锅（可以极大简化烹饪过程和时间）",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "砂锅（相比于炒锅更适合炖汤）",
-        "amount": "",
-        "optional": false
-      },
       {
         "name": "排骨",
         "amount": "",
@@ -17700,11 +16975,6 @@
       },
       {
         "name": "食用盐",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "砂锅（没有的话，用铁锅也行）",
         "amount": "",
         "optional": false
       }
@@ -17938,11 +17208,6 @@
         "name": "猪油（或芝麻香油）",
         "amount": "",
         "optional": false
-      },
-      {
-        "name": "擦丝器",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -18032,16 +17297,6 @@
       },
       {
         "name": "食用油",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "电饭锅",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "小碗若干",
         "amount": "",
         "optional": false
       }
@@ -18328,21 +17583,6 @@
         "optional": false
       },
       {
-        "name": "粥锅（普通锅容易糊底，有条件可选择高压锅）",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "中号玻璃碗（或其他中号不锈钢容器）",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "小碗若干",
-        "amount": "",
-        "optional": false
-      },
-      {
         "name": "薏米",
         "amount": "",
         "optional": false
@@ -18460,11 +17700,6 @@
       },
       {
         "name": "食用盐",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "瓦罐或者高压锅",
         "amount": "",
         "optional": false
       }
@@ -18820,11 +18055,6 @@
         "name": "胡萝卜",
         "amount": "",
         "optional": true
-      },
-      {
-        "name": "炒锅（可以使用同一个平底锅替代）",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -19047,11 +18277,6 @@
         "name": "盐",
         "amount": "",
         "optional": false
-      },
-      {
-        "name": "烤箱或明火",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -19149,11 +18374,6 @@
       },
       {
         "name": "大蒜（蒜蓉烤饼版本，可选）",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "平底锅（不粘锅或铸铁锅）",
         "amount": "",
         "optional": false
       }
@@ -19305,11 +18525,6 @@
       },
       {
         "name": "盐",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "厚底锅（带盖，密封用）",
         "amount": "",
         "optional": false
       },
@@ -19567,17 +18782,7 @@
         "optional": true
       },
       {
-        "name": "烤箱 *（**不要使用不带控温的烤箱**）*",
-        "amount": "",
-        "optional": false
-      },
-      {
         "name": "布",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "硅油纸或模具",
         "amount": "",
         "optional": false
       }
@@ -19675,21 +18880,6 @@
     "name": "微波炉腊肠煲仔饭",
     "category": "staple",
     "ingredients": [
-      {
-        "name": "工具",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "2 个大碗（推荐微波炉专用碗）",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "1 个小碗",
-        "amount": "",
-        "optional": false
-      },
       {
         "name": "原料",
         "amount": "",
@@ -19824,11 +19014,6 @@
       },
       {
         "name": "冷水",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "直径 30cm 以上的盆",
         "amount": "",
         "optional": false
       },
@@ -20009,21 +19194,6 @@
       },
       {
         "name": "白砂糖",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "烘焙油纸",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "披萨石（有更好，没有普通烤盘也可以）",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "擀面杖（非必需）",
         "amount": "",
         "optional": false
       }
@@ -20349,17 +19519,7 @@
         "optional": false
       },
       {
-        "name": "油 + 锅 + 菜刀 + 铲子",
-        "amount": "",
-        "optional": false
-      },
-      {
         "name": "蒸篦子",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "额外的盆",
         "amount": "",
         "optional": false
       }
@@ -20475,11 +19635,6 @@
       {
         "name": "黑胡椒粉",
         "amount": "份数 * 1 g",
-        "optional": false
-      },
-      {
-        "name": "鏊子 或 平底不粘锅（直径不小于 28 cm）",
-        "amount": "",
         "optional": false
       }
     ],
@@ -20829,11 +19984,6 @@
       },
       {
         "name": "黄瓜、面筋块、绿豆芽、鸡蛋、蒜瓣、小葱、淀粉",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "盆、盘子",
         "amount": "",
         "optional": false
       }
@@ -21493,11 +20643,6 @@
         "name": "水",
         "amount": "",
         "optional": false
-      },
-      {
-        "name": "厚底煮锅+严丝合缝的锅盖（制作过程中不会有大量蒸汽泄漏）",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -21641,11 +20786,6 @@
       },
       {
         "name": "盐",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "高压锅（推荐）或普通汤锅",
         "amount": "",
         "optional": false
       }
@@ -22067,11 +21207,6 @@
         "optional": false
       },
       {
-        "name": "蒸锅，需带笼屉",
-        "amount": "",
-        "optional": false
-      },
-      {
         "name": "花椒",
         "amount": "",
         "optional": false
@@ -22320,16 +21455,6 @@
       },
       {
         "name": "醋包、辣椒油等调味包",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "煮锅",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "电磁炉/灶台",
         "amount": "",
         "optional": false
       },
@@ -22664,11 +21789,6 @@
       },
       {
         "name": "糖",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "一口有点深度的锅",
         "amount": "",
         "optional": false
       }
@@ -23059,11 +22179,6 @@
         "name": "复配食品增稠剂（κ-卡拉胶 45%、瓜尔胶 35%、氯化钾 20%）（或玉米淀粉）（低脂版本）",
         "amount": "",
         "optional": false
-      },
-      {
-        "name": "蒸笼垫（推荐顺序为刷油竹垫、草垫、粽叶、带孔硅油纸，传统上用草垫，现在更多用带孔硅油纸）",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -23235,11 +22350,6 @@
         "name": "小苏打",
         "amount": "",
         "optional": false
-      },
-      {
-        "name": "深锅（炸饼用）",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -23353,11 +22463,6 @@
       },
       {
         "name": "原料：半干荞麦面、娃娃菜、生菜",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "洗菜盆、直径 18cm 的小锅",
         "amount": "",
         "optional": false
       }
@@ -24059,11 +23164,6 @@
         "name": "盐",
         "amount": "",
         "optional": false
-      },
-      {
-        "name": "炒锅（带盖）",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -24174,11 +23274,6 @@
       },
       {
         "name": "食用油",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "深锅或炒锅",
         "amount": "",
         "optional": false
       }
@@ -24795,11 +23890,6 @@
         "name": "两个塑料簸箕",
         "amount": "",
         "optional": false
-      },
-      {
-        "name": "若干吸油纸",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -25385,16 +24475,6 @@
       },
       {
         "name": "食用油（用于油炸，需能没过整颗洋葱）",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "深锅（选直径 16cm 以下的深锅或汤锅，锅壁要高于洋葱，不能用浅口平底锅）",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "厨房温度计",
         "amount": "",
         "optional": false
       }
@@ -26311,11 +25391,6 @@
         "name": "生抽",
         "amount": "",
         "optional": false
-      },
-      {
-        "name": "铲子",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -26494,11 +25569,6 @@
       },
       {
         "name": "盐",
-        "amount": "",
-        "optional": false
-      },
-      {
-        "name": "砵或者有一定深度的碗",
         "amount": "",
         "optional": false
       }
@@ -27275,11 +26345,6 @@
         "name": "香油",
         "amount": "",
         "optional": false
-      },
-      {
-        "name": "深一点的小铁盆",
-        "amount": "",
-        "optional": false
       }
     ],
     "steps": [
@@ -27592,11 +26657,6 @@
       },
       {
         "name": "食盐",
-        "amount": "",
-        "optional": true
-      },
-      {
-        "name": "搅拌器",
         "amount": "",
         "optional": true
       }

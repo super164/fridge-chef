@@ -15,7 +15,44 @@ TOOL_WORDS = {
     "案板", "砧板", "筛子", "温度计", "厨房纸", "保鲜膜", "锡纸",
     "烤盘", "烤架", "搅拌机", "料理机", "打蛋器", "擀面杖", "模具",
     "秤", "量杯", "量勺", "牙签", "竹签", "棉线", "剪刀", "夹子",
+    "保鲜盒", "密封盒", "饭盒", "塑料盒", "玻璃盒", "分格盒",
+    "密封袋", "保鲜袋", "裱花袋", "过滤袋", "茶包袋", "奶茶过滤袋",
+    "罐子", "瓦罐", "密封罐", "玻璃罐", "陶瓷罐",
+    "试剂瓶", "玻璃瓶", "密封瓶", "塑料瓶", "油瓶",
+    "塑料桶", "水桶", "油桶", "量筒", "烘焙纸", "烤纸",
+    "滤网", "筛网", "烤网", "漏网", "网筛", "蒸网",
+    "雪克瓶", "捣药罐", "披萨石",
 }
+
+# 工具/容器常见词。原料节里经常混入“炒锅”“小碗”“保鲜膜”等。
+TOOL_HINTS = (
+    "锅", "刀", "碗", "盘", "杯", "勺", "铲", "夹", "模具", "烤盘", "烤箱",
+    "微波炉", "电饭煲", "搅拌机", "打蛋器", "榨汁机", "料理机", "破壁机",
+    "温度计", "秤", "炉", "灶", "蒸笼", "蒸架", "烤网", "滤网", "筛网",
+    "容器", "工具", "保鲜膜", "锡纸", "锡箔", "铝箔", "油纸", "厨房纸",
+    "吸油纸", "手套", "牙签", "竹签", "棉线", "剪刀", "定时器", "量杯",
+    "量勺", "打火机", "搅拌器", "压汁器", "刨丝器", "擦丝器", "削皮刀",
+    "刮刀", "餐刀", "水果刀", "笊篱", "盆", "盖", "架",
+    "壶", "机", "器",
+)
+
+# 这些是食物，即使含有工具词也不能过滤。
+FOOD_EXCEPTIONS = (
+    "火锅", "锅巴", "锅贴", "锅盔", "刀豆", "刀鱼", "刀削面",
+    "杯面", "杯装", "盒装", "盒饭", "袋装", "袋泡", "罐装", "瓶装",
+    "桶装", "有机", "夹心", "盆菜", "盖菜", "盖浇饭", "网纹瓜", "盘菜",
+)
+
+
+def is_tool(name: str) -> bool:
+    name = re.sub(r"[（(][^）)]*[）)]", "", name).strip()
+    if not name:
+        return False
+    if name in TOOL_WORDS:
+        return True
+    if any(food in name for food in FOOD_EXCEPTIONS):
+        return False
+    return any(hint in name for hint in TOOL_HINTS)
 
 SECTION_ALIASES = {
     "ingredients": {"必备原料和工具", "原料", "食材", "必备原料"},
@@ -108,7 +145,7 @@ def parse_ingredients(text: str, amounts: dict[str, str]) -> list[dict]:
     for item in list_items(text):
         optional = bool(re.search(r"[（(]\s*可选[^）)]*[）)]", item))
         name = re.sub(r"[（(]\s*可选[^）)]*[）)]", "", item).strip()
-        if not name or name in TOOL_WORDS:
+        if not name or is_tool(name):
             continue
         if name in seen:
             seen[name]["optional"] = seen[name]["optional"] and optional

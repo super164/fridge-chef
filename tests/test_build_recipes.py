@@ -1,7 +1,7 @@
 import json
 from pathlib import Path
 
-from scripts.build_recipes import build_all, parse_recipe
+from scripts.build_recipes import build_all, is_tool, parse_recipe
 
 SAMPLE = """# 西红柿炒鸡蛋的做法
 
@@ -175,3 +175,19 @@ def test_parse_recipe_supports_dash_and_plus_bullets(tmp_path: Path):
 
     assert [item["name"] for item in recipe["ingredients"]] == ["西红柿", "鸡蛋"]
     assert recipe["steps"] == ["切", "炒"]
+
+
+def test_is_tool_filters_tools_but_keeps_food():
+    assert is_tool("炒锅")
+    assert is_tool("搅拌器")
+    assert is_tool("厨房纸")
+    assert is_tool("烘焙纸")
+    assert is_tool("小刀（或者可以去除夹心的工具）")
+    assert not is_tool("火锅底料")
+    assert not is_tool("刀豆")
+    assert not is_tool("杯面")
+    assert not is_tool("盒装豆腐")
+    assert not is_tool("有机酱油")
+    assert not is_tool("网购蛋挞液 1 盒，蛋挞皮 1 盒")
+    assert not is_tool("1 袋半成品薯条")
+    assert not is_tool("未过期的一袋速冻水饺")
