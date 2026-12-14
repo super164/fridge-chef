@@ -4,6 +4,14 @@ from typing import Mapping
 import os
 
 
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+
+
+def _resolve_path(value: str) -> Path:
+    path = Path(value)
+    return path if path.is_absolute() else PROJECT_ROOT / path
+
+
 @dataclass(frozen=True)
 class Config:
     api_key: str
@@ -28,7 +36,7 @@ def load_config(env: Mapping[str, str] | None = None) -> Config:
         raise ConfigError("缺少DEEPSEEK_MODEL，请在.env中配置")
 
     base_url=(env.get("DEEPSEEK_BASE_URL","https://api.deepseek.com")).strip()
-    db_path=Path(env.get("FRIDGECHEF_DB","data/fridgechef.db"))
-    recipes_path = Path(env.get("FRIDGECHEF_RECIPES","data/recipes.json"))
+    db_path = _resolve_path(env.get("FRIDGECHEF_DB", "data/fridgechef.db"))
+    recipes_path = _resolve_path(env.get("FRIDGECHEF_RECIPES", "data/recipes.json"))
 
     return Config(api_key, base_url, model, db_path, recipes_path)
