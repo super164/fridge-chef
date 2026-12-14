@@ -44,6 +44,18 @@ def recipes():
             steps=["..."],
             minutes=20,
         ),
+        Recipe(
+            id="pork",
+            name="青椒炒肉",
+            category="meat_dish",
+            ingredients=[
+                Ingredient(name="五花肉"),
+                Ingredient(name="青椒"),
+            ],
+            steps=["..."],
+            minutes=10,
+            difficulty="简单",
+        ),
     ]
 
 
@@ -85,3 +97,15 @@ def test_unknown_minutes_included_with_flag(recipes):
 def test_known_over_time_is_filtered(recipes):
     result = match_recipes(recipes, ["鸡蛋", "西红柿"], max_minutes=10)
     assert all(item.recipe_id != "tomato-egg" for item in result)
+
+
+def test_only_recipes_using_have_are_returned(recipes):
+    result = match_recipes(recipes, ["猪肉"])
+    assert [item.recipe_id for item in result] == ["pork"]
+    assert result[0].matched_user == ["五花肉"]
+
+
+def test_matched_user_excludes_pantry(recipes):
+    result = match_recipes(recipes, ["鸡蛋", "西红柿"])[0]
+    assert set(result.matched_user) == {"鸡蛋", "西红柿"}
+    assert "盐" not in result.matched_user

@@ -22,6 +22,7 @@ class MatchResult(BaseModel):
     difficulty: str | None
     coverage: float
     matched: list[str] = Field(default_factory=list)
+    matched_user: list[str] = Field(default_factory=list)
     missing_required: list[str] = Field(default_factory=list)
     missing_optional: list[str] = Field(default_factory=list)
     time_unknown: bool = False
@@ -49,7 +50,8 @@ def match_recipes(
     avoid: list[str] | None = None,
     limit: int = 5,
 ) -> list[MatchResult]:
-    available = {normalize_ingredient(item) for item in have if item.strip()} | PANTRY
+    have_set = {normalize_ingredient(item) for item in have if item.strip()}
+    available = have_set | PANTRY
     avoid_set = expand_avoid(avoid)
     results: list[MatchResult] = []
 
@@ -58,6 +60,14 @@ def match_recipes(
         optional = [item for item in recipe.ingredients if item.optional]
 
         required_names = [normalize_ingredient(item.name) for item in required]
+        matched_user = [
+            item.name for item, name in zip(required, required_names) if name in have_set
+        ]
+
+        # 只保留真正用到用户现有食材的菜；否则“缺料最少”的无关菜会挤掉相关菜
+        if have_set and not matched_user:
+            continue
+
         if avoid_set.intersection(required_names):
             continue
 
@@ -84,6 +94,7 @@ def match_recipes(
             difficulty=recipe.difficulty,
             coverage=coverage,
             matched=matched,
+            matched_user=matched_user,
             missing_required=missing_required,
             missing_optional=missing_optional,
             time_unknown=recipe.minutes is None,
@@ -91,6 +102,7 @@ def match_recipes(
 
     results.sort(key=lambda item: (
         len(item.missing_required),
+        -len(item.matched_user),
         -item.coverage,
         item.minutes is None,
         item.minutes if item.minutes is not None else 9999,
