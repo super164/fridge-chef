@@ -3,6 +3,43 @@
   "parsed": 374,
   "failed": 0,
   "skipped": 1,
+  "quality": {
+    "with_description": 374,
+    "unknown_minutes": [
+      "aquatic/香煎翘嘴鱼/香煎翘嘴鱼",
+      "breakfast/燕麦鸡蛋饼",
+      "condiment/蔗糖糖浆/蔗糖糖浆",
+      "drink/柠檬水/柠檬水",
+      "meat_dish/卤菜/卤菜",
+      "meat_dish/柱候牛腩/柱候牛腩",
+      "meat_dish/空气炸锅脆皮现腌炸鸡/空气炸锅脆皮现腌炸鸡",
+      "meat_dish/葱烧鸡腿",
+      "soup/排骨苦瓜汤/排骨苦瓜汤",
+      "soup/腊八粥",
+      "staple/热干面",
+      "staple/猪油拌饭",
+      "vegetable_dish/凉拌木耳/凉拌木耳",
+      "vegetable_dish/凉拌油麦菜"
+    ],
+    "ingredient_count": 3151,
+    "with_amount": 2526,
+    "no_amounts": [
+      "aquatic/微波葱姜黑鳕鱼",
+      "breakfast/水煮玉米",
+      "drink/Mojito莫吉托",
+      "meat_dish/桂林十八酿/桂林十八酿",
+      "meat_dish/羊排焖面/羊排焖面",
+      "semi-finished/速冻水饺",
+      "soup/米粥",
+      "soup/陈皮排骨汤/陈皮排骨汤",
+      "staple/披萨饼皮/披萨饼皮",
+      "staple/汤面",
+      "staple/炒河粉",
+      "staple/烧饼/芝麻烧饼",
+      "staple/米饭/煮锅蒸米饭",
+      "staple/米饭/电饭煲蒸米饭"
+    ]
+  },
   "failures": [],
   "skips": [
     {

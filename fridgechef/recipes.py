@@ -79,6 +79,7 @@ class Recipe(BaseModel):
     id: str
     name: str
     category: str = ""
+    description: str = ""
     ingredients: list[Ingredient] = Field(default_factory=list)
     steps: list[str] = Field(default_factory=list)
     servings: int = 2

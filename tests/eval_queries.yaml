@@ -1,0 +1,15 @@
+- id: q1
+  question: "两个人，我有鸡蛋、西红柿、白菜，10分钟内能做什么？"
+  expect_tool: find_recipes
+  expect_any_recipe_names: ["太阳蛋", "西红柿炒鸡蛋", "鸡蛋花", "水油焖蔬菜"]
+
+- id: q2
+  question: "一个人，我有豆腐，不吃辣，10分钟内能做什么？"
+  expect_tool: find_recipes
+  forbid_answer_text: ["麻婆豆腐"]
+
+- id: q3
+  question: "一个人，15分钟内，我有猪肉，能做啥？"
+  expect_tool: find_recipes
+  expect_any_recipe_names: ["农家一碗香", "肉蛋盖饭", "青椒土豆炒肉", "老友猪肉粉", "青椒酿"]
+  expect_answer_not_contains: ["没有猪肉菜"]

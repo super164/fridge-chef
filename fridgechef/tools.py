@@ -8,7 +8,7 @@ def build_tools(recipes:list[Recipe]):
             have:list[str],
             max_minutes:int | None = None,
             avoid:list[str] | None = None,
-            limit:int = 50,
+            limit:int = 5,
     ) -> list[dict]:
         """根据用户现有的食材推荐菜谱，返回候选、材料、时长。"""
         results =match_recipes(recipes,have,max_minutes,avoid,limit)
