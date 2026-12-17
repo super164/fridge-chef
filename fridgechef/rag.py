@@ -2,12 +2,16 @@
 
 import os
 from typing import Mapping
-
 from langchain_core.documents import Document
 from langchain_core.embeddings import Embeddings
-
 from fridgechef.recipes import Recipe
+from pathlib import Path
+from langchain_chroma import Chroma
+from fridgechef.config import PROJECT_ROOT
 
+
+CHROMA_DIR=PROJECT_ROOT / "data" / "chroma"
+COLLECTION_NAME="fridgechef_recipes"
 
 class EmbeddingConfigError(Exception):
     """embedding 配置缺失或非法。"""
@@ -63,6 +67,7 @@ def get_embeddings(env: Mapping[str, str] | None = None) -> Embeddings:
         api_key=api_key,
         # 第三方 OpenAI 兼容接口未必支持 token 数组输入，直接发原文更稳
         check_embedding_ctx_length=False,
+        chunk_size=10,
     )
 
 
@@ -86,3 +91,50 @@ def recipe_documents(recipes: list[Recipe]) -> list[Document]:
             metadata["minutes"] = recipe.minutes
         documents.append(Document(page_content="\n".join(lines), metadata=metadata))
     return documents
+
+
+def load_vectorstore(
+        persist_dir:Path=CHROMA_DIR,
+        embeddings:Embeddings|None=None,
+)->Chroma |None :
+    if not(persist_dir/"chroma.sqlite3").exists():
+        return None
+    if embeddings is None:
+        embeddings=get_embeddings()
+
+    return Chroma(
+        collection_name=COLLECTION_NAME,
+        embedding_function=embeddings,
+        persist_directory=str(persist_dir),
+        create_collection_if_not_exists=False
+    )
+
+
+def build_vectorstore(
+    recipes: list[Recipe],
+    persist_dir: Path = CHROMA_DIR,
+    embeddings: Embeddings | None = None,
+    reset: bool = False,
+) -> Chroma:
+    if embeddings is None:
+        embeddings=get_embeddings()
+
+    docs=recipe_documents(recipes)
+    ids=[doc.metadata["recipe_id"] for doc in docs]
+
+    store=Chroma(
+        collection_name=COLLECTION_NAME,
+        embedding_function=embeddings,
+        persist_directory=str(persist_dir),
+    )
+    if reset:
+        store.reset_collection()
+
+    store.add_documents(documents=docs, ids=ids)
+
+    return store
+
+
+
+
+

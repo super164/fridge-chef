@@ -1,0 +1,272 @@
+{
+  "暖胃的汤": [
+    {
+      "id": "soup/山药南瓜炖鸡汤",
+      "distance": 0.8552713990211487,
+      "label": 1
+    },
+    {
+      "id": "soup/羊肉汤/羊肉汤",
+      "distance": 0.874577522277832,
+      "label": 1
+    },
+    {
+      "id": "soup/玉米排骨汤/玉米排骨汤",
+      "distance": 0.8824523687362671,
+      "label": 1
+    },
+    {
+      "id": "soup/番茄牛肉蛋花汤",
+      "distance": 0.9232484698295593,
+      "label": 1
+    },
+    {
+      "id": "staple/汤面",
+      "distance": 0.9468109607696533,
+      "label": 0
+    }
+  ],
+  "清爽的凉菜": [
+    {
+      "id": "vegetable_dish/凉拌黄瓜",
+      "distance": 0.6351317763328552,
+      "label": 1
+    },
+    {
+      "id": "semi-finished/凉皮",
+      "distance": 0.8228634595870972,
+      "label": 1
+    },
+    {
+      "id": "vegetable_dish/糖拌西红柿/糖拌西红柿",
+      "distance": 0.8793877363204956,
+      "label": 1
+    },
+    {
+      "id": "drink/Mojito莫吉托",
+      "distance": 0.8800349831581116,
+      "label": 0
+    },
+    {
+      "id": "vegetable_dish/凉拌豆腐",
+      "distance": 0.8820124864578247,
+      "label": 1
+    }
+  ],
+  "西红柿炒鸡蛋怎么做": [
+    {
+      "id": "vegetable_dish/西红柿炒鸡蛋",
+      "distance": 0.34903520345687866,
+      "label": 1
+    },
+    {
+      "id": "soup/西红柿鸡蛋汤",
+      "distance": 0.46947869658470154,
+      "label": 0
+    },
+    {
+      "id": "staple/西红柿鸡蛋挂面/西红柿鸡蛋挂面",
+      "distance": 0.6011525392532349,
+      "label": 0
+    },
+    {
+      "id": "vegetable_dish/西红柿豆腐汤羹/西红柿豆腐汤羹",
+      "distance": 0.6144595146179199,
+      "label": 0
+    },
+    {
+      "id": "vegetable_dish/西葫芦炒鸡蛋/西葫芦炒鸡蛋",
+      "distance": 0.6425013542175293,
+      "label": 0
+    }
+  ],
+  "适合新手的早餐": [
+    {
+      "id": "breakfast/鸡蛋三明治",
+      "distance": 0.8673708438873291,
+      "label": 1
+    },
+    {
+      "id": "breakfast/吐司果酱",
+      "distance": 0.921318769454956,
+      "label": 1
+    },
+    {
+      "id": "breakfast/手抓饼",
+      "distance": 0.9321349859237671,
+      "label": 1
+    },
+    {
+      "id": "breakfast/燕麦鸡蛋饼",
+      "distance": 0.9525200724601746,
+      "label": 1
+    },
+    {
+      "id": "vegetable_dish/炒滑蛋/炒滑蛋",
+      "distance": 0.9960750341415405,
+      "label": 1
+    }
+  ],
+  "如何学习 Python 编程": [
+    {
+      "id": "meat_dish/血浆鸭/血浆鸭",
+      "distance": 1.242453932762146,
+      "label": 0
+    },
+    {
+      "id": "aquatic/红烧鱼头",
+      "distance": 1.2489880323410034,
+      "label": 0
+    },
+    {
+      "id": "meat_dish/水煮肉片",
+      "distance": 1.2498290538787842,
+      "label": 0
+    },
+    {
+      "id": "meat_dish/咕噜肉",
+      "distance": 1.2541468143463135,
+      "label": 0
+    },
+    {
+      "id": "vegetable_dish/雷椒皮蛋",
+      "distance": 1.281421184539795,
+      "label": 0
+    }
+  ],
+  "北京明天天气怎么样": [
+    {
+      "id": "drink/酸梅汤（半成品加工）",
+      "distance": 1.0290864706039429,
+      "label": 0
+    },
+    {
+      "id": "vegetable_dish/糖拌西红柿/糖拌西红柿",
+      "distance": 1.1860204935073853,
+      "label": 0
+    },
+    {
+      "id": "dessert/无厨师机蜂蜜面包/无厨师机蜂蜜面包",
+      "distance": 1.1940921545028687,
+      "label": 0
+    },
+    {
+      "id": "vegetable_dish/凉拌黄瓜",
+      "distance": 1.2007865905761719,
+      "label": 0
+    },
+    {
+      "id": "vegetable_dish/乾隆白菜/乾隆白菜",
+      "distance": 1.2048001289367676,
+      "label": 0
+    }
+  ],
+  "适合冬天喝的热汤": [
+    {
+      "id": "soup/羊肉汤/羊肉汤",
+      "distance": 0.9803347587585449,
+      "label": 1
+    },
+    {
+      "id": "meat_dish/萝卜炖羊排",
+      "distance": 1.0118826627731323,
+      "label": 0
+    },
+    {
+      "id": "soup/山药南瓜炖鸡汤",
+      "distance": 1.0560311079025269,
+      "label": 1
+    },
+    {
+      "id": "drink/冬瓜茶",
+      "distance": 1.067634105682373,
+      "label": 0
+    },
+    {
+      "id": "soup/米粥",
+      "distance": 1.0722994804382324,
+      "label": 1
+    }
+  ],
+  "夏天解暑的饮品": [
+    {
+      "id": "drink/酸梅汤/酸梅汤",
+      "distance": 0.9961403608322144,
+      "label": 1
+    },
+    {
+      "id": "drink/柠檬水/柠檬水",
+      "distance": 1.0009814500808716,
+      "label": 1
+    },
+    {
+      "id": "drink/Mojito莫吉托",
+      "distance": 1.0141069889068604,
+      "label": 1
+    },
+    {
+      "id": "drink/百香果橙子特调/百香果橙子特调",
+      "distance": 1.0451067686080933,
+      "label": 1
+    },
+    {
+      "id": "drink/冬瓜茶",
+      "distance": 1.0598037242889404,
+      "label": 1
+    }
+  ],
+  "不酸的白菜做法": [
+    {
+      "id": "vegetable_dish/乾隆白菜/乾隆白菜",
+      "distance": 0.7608482837677002,
+      "label": 0
+    },
+    {
+      "id": "vegetable_dish/手撕包菜/手撕包菜",
+      "distance": 0.8583412170410156,
+      "label": 0
+    },
+    {
+      "id": "vegetable_dish/清炒花菜",
+      "distance": 0.8699114918708801,
+      "label": 0
+    },
+    {
+      "id": "aquatic/鲤鱼炖白菜/鲤鱼炖白菜",
+      "distance": 0.8808225989341736,
+      "label": 1
+    },
+    {
+      "id": "vegetable_dish/凉拌油麦菜",
+      "distance": 0.9030959606170654,
+      "label": 0
+    }
+  ],
+  "如何安装 MySQL": [
+    {
+      "id": "meat_dish/鱼香肉丝",
+      "distance": 1.2367799282073975,
+      "label": 0
+    },
+    {
+      "id": "soup/米粥",
+      "distance": 1.263122797012329,
+      "label": 0
+    },
+    {
+      "id": "vegetable_dish/凉拌木耳/凉拌木耳",
+      "distance": 1.2733440399169922,
+      "label": 0
+    },
+    {
+      "id": "meat_dish/小炒黄牛肉/小炒黄牛肉",
+      "distance": 1.2738643884658813,
+      "label": 0
+    },
+    {
+      "id": "aquatic/混合烤鱼/烤鱼",
+      "distance": 1.2850407361984253,
+      "label": 0
+    }
+  ]
+}
